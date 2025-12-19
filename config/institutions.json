@@ -1,0 +1,1056 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "last_updated": "2024-12-19",
+    "description": "Portuguese SNS Healthcare Institutions - Post Decreto-Lei 102/2023 Reform",
+    "total_uls": 39,
+    "total_ipo": 3,
+    "total_institutions": 42
+  },
+  "institutions": {
+    "ULS": [
+      {
+        "id": "uls_matosinhos",
+        "name": "ULS de Matosinhos",
+        "official_name": "Unidade Local de Saúde de Matosinhos, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "503178849",
+        "creation_year": 1999,
+        "legacy_entities": [
+          "Hospital Pedro Hispano",
+          "ACES de Matosinhos"
+        ],
+        "municipalities": [
+          "Matosinhos"
+        ],
+        "website": "https://www.ulsm.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_alto_minho",
+        "name": "ULS do Alto Minho",
+        "official_name": "Unidade Local de Saúde do Alto Minho, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508063440",
+        "creation_year": 2008,
+        "legacy_entities": [
+          "Hospital de Santa Luzia",
+          "ACES do Alto Minho"
+        ],
+        "municipalities": [
+          "Viana do Castelo",
+          "Ponte de Lima",
+          "Arcos de Valdevez",
+          "Caminha",
+          "Melgaço",
+          "Monção",
+          "Paredes de Coura",
+          "Ponte da Barca",
+          "Valença",
+          "Vila Nova de Cerveira"
+        ],
+        "website": "https://www.ulsam.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_nordeste",
+        "name": "ULS do Nordeste",
+        "official_name": "Unidade Local de Saúde do Nordeste, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508101678",
+        "creation_year": 2011,
+        "legacy_entities": [
+          "Unidade Hospitalar de Bragança",
+          "Unidade Hospitalar de Macedo de Cavaleiros",
+          "Unidade Hospitalar de Mirandela"
+        ],
+        "municipalities": [
+          "Bragança",
+          "Macedo de Cavaleiros",
+          "Mirandela",
+          "Alfândega da Fé",
+          "Carrazeda de Ansiães",
+          "Freixo de Espada à Cinta",
+          "Miranda do Douro",
+          "Mogadouro",
+          "Torre de Moncorvo",
+          "Vila Flor",
+          "Vimioso",
+          "Vinhais"
+        ],
+        "website": "https://www.ulsne.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_guarda",
+        "name": "ULS da Guarda",
+        "official_name": "Unidade Local de Saúde da Guarda, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508086671",
+        "creation_year": 2008,
+        "legacy_entities": [
+          "Hospital Sousa Martins",
+          "Hospital Nossa Senhora da Assunção"
+        ],
+        "municipalities": [
+          "Guarda",
+          "Seia",
+          "Gouveia",
+          "Celorico da Beira",
+          "Fornos de Algodres",
+          "Manteigas",
+          "Mêda",
+          "Pinhel",
+          "Sabugal",
+          "Trancoso",
+          "Aguiar da Beira",
+          "Almeida",
+          "Figueira de Castelo Rodrigo"
+        ],
+        "website": "https://www.ulsg.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_castelo_branco",
+        "name": "ULS de Castelo Branco",
+        "official_name": "Unidade Local de Saúde de Castelo Branco, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508119980",
+        "creation_year": 2011,
+        "legacy_entities": [
+          "Hospital Amato Lusitano",
+          "ACES da Beira Interior Sul"
+        ],
+        "municipalities": [
+          "Castelo Branco",
+          "Idanha-a-Nova",
+          "Penamacor",
+          "Vila Velha de Ródão"
+        ],
+        "website": "https://www.ulscb.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_baixo_alentejo",
+        "name": "ULS do Baixo Alentejo",
+        "official_name": "Unidade Local de Saúde do Baixo Alentejo, E.P.E.",
+        "region": "Alentejo",
+        "ars": "ARS Alentejo",
+        "nif": "508090696",
+        "creation_year": 2008,
+        "legacy_entities": [
+          "Hospital José Joaquim Fernandes",
+          "ACES do Baixo Alentejo"
+        ],
+        "municipalities": [
+          "Beja",
+          "Aljustrel",
+          "Almodôvar",
+          "Alvito",
+          "Barrancos",
+          "Castro Verde",
+          "Cuba",
+          "Ferreira do Alentejo",
+          "Mértola",
+          "Moura",
+          "Ourique",
+          "Serpa",
+          "Vidigueira"
+        ],
+        "website": "https://www.ulsba.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_norte_alentejano",
+        "name": "ULS do Norte Alentejano",
+        "official_name": "Unidade Local de Saúde do Norte Alentejano, E.P.E.",
+        "region": "Alentejo",
+        "ars": "ARS Alentejo",
+        "nif": "508084793",
+        "creation_year": 2007,
+        "legacy_entities": [
+          "Hospital Dr. José Maria Grande",
+          "Hospital de Santa Luzia de Elvas"
+        ],
+        "municipalities": [
+          "Portalegre",
+          "Elvas",
+          "Alter do Chão",
+          "Arronches",
+          "Avis",
+          "Campo Maior",
+          "Castelo de Vide",
+          "Crato",
+          "Fronteira",
+          "Gavião",
+          "Marvão",
+          "Monforte",
+          "Nisa",
+          "Ponte de Sor",
+          "Sousel"
+        ],
+        "website": "https://www.ulsna.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_litoral_alentejano",
+        "name": "ULS do Litoral Alentejano",
+        "official_name": "Unidade Local de Saúde do Litoral Alentejano, E.P.E.",
+        "region": "Alentejo",
+        "ars": "ARS Alentejo",
+        "nif": "509253301",
+        "creation_year": 2012,
+        "legacy_entities": [
+          "Hospital do Litoral Alentejano",
+          "ACES do Alentejo Litoral"
+        ],
+        "municipalities": [
+          "Santiago do Cacém",
+          "Sines",
+          "Odemira",
+          "Grândola",
+          "Alcácer do Sal"
+        ],
+        "website": "https://www.ulsla.min-saude.pt",
+        "type": "ULS_ORIGINAL"
+      },
+      {
+        "id": "uls_braga",
+        "name": "ULS de Braga",
+        "official_name": "Unidade Local de Saúde de Braga, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508268670",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital de Braga",
+          "ACES Cávado I - Braga",
+          "ACES Cávado II - Gerês/Cabreira"
+        ],
+        "municipalities": [
+          "Braga",
+          "Amares",
+          "Póvoa de Lanhoso",
+          "Terras de Bouro",
+          "Vieira do Minho"
+        ],
+        "website": "https://www.ulsbraga.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_povoa_vila_conde",
+        "name": "ULS da Póvoa de Varzim/Vila do Conde",
+        "official_name": "Unidade Local de Saúde da Póvoa de Varzim/Vila do Conde, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508480000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Póvoa de Varzim/Vila do Conde",
+          "ACES Grande Porto IV"
+        ],
+        "municipalities": [
+          "Póvoa de Varzim",
+          "Vila do Conde"
+        ],
+        "website": "https://www.ulspvvc.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_medio_ave",
+        "name": "ULS do Médio Ave",
+        "official_name": "Unidade Local de Saúde do Médio Ave, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508490000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar do Médio Ave",
+          "ACES Grande Porto I - Santo Tirso/Trofa",
+          "ACES Ave - Famalicão"
+        ],
+        "municipalities": [
+          "Santo Tirso",
+          "Trofa",
+          "Vila Nova de Famalicão"
+        ],
+        "website": "https://www.ulsma.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_gaia_espinho",
+        "name": "ULS de Vila Nova de Gaia/Espinho",
+        "official_name": "Unidade Local de Saúde de Vila Nova de Gaia/Espinho, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508500000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar de Vila Nova de Gaia/Espinho",
+          "ACES Grande Porto VII - Gaia",
+          "ACES Grande Porto VIII - Espinho/Gaia"
+        ],
+        "municipalities": [
+          "Vila Nova de Gaia",
+          "Espinho"
+        ],
+        "website": "https://www.ulsgaia.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_tad",
+        "name": "ULS de Trás-os-Montes e Alto Douro",
+        "official_name": "Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508510000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar de Trás-os-Montes e Alto Douro",
+          "ACES Alto Tâmega e Barroso",
+          "ACES Douro I - Marão e Douro Norte",
+          "ACES Douro II - Douro Sul"
+        ],
+        "municipalities": [
+          "Vila Real",
+          "Peso da Régua",
+          "Chaves",
+          "Valpaços",
+          "Alijó",
+          "Boticas",
+          "Mesão Frio",
+          "Mondim de Basto",
+          "Montalegre",
+          "Murça",
+          "Ribeira de Pena",
+          "Sabrosa",
+          "Santa Marta de Penaguião",
+          "Vila Pouca de Aguiar",
+          "Armamar",
+          "Lamego",
+          "Moimenta da Beira",
+          "Penedono",
+          "Resende",
+          "São João da Pesqueira",
+          "Sernancelhe",
+          "Tabuaço",
+          "Tarouca",
+          "Cinfães",
+          "Castro Daire"
+        ],
+        "website": "https://www.ulstad.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_entre_douro_vouga",
+        "name": "ULS de Entre Douro e Vouga",
+        "official_name": "Unidade Local de Saúde de Entre Douro e Vouga, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508520000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar de Entre o Douro e Vouga",
+          "ACES Entre Douro e Vouga I - Feira/Arouca",
+          "ACES Entre Douro e Vouga II - Aveiro Norte"
+        ],
+        "municipalities": [
+          "Santa Maria da Feira",
+          "São João da Madeira",
+          "Arouca",
+          "Oliveira de Azeméis",
+          "Vale de Cambra"
+        ],
+        "website": "https://www.ulsedv.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_porto",
+        "name": "ULS de São João",
+        "official_name": "Unidade Local de Saúde de São João, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508530000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Universitário de São João",
+          "ACES Porto Oriental"
+        ],
+        "municipalities": [
+          "Porto (parte)",
+          "Maia",
+          "Valongo",
+          "Gondomar (parte)"
+        ],
+        "website": "https://www.ulssaojoao.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_santo_antonio",
+        "name": "ULS de Santo António",
+        "official_name": "Unidade Local de Saúde de Santo António, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508540000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Universitário do Porto",
+          "ACES Porto Ocidental"
+        ],
+        "municipalities": [
+          "Porto (parte)"
+        ],
+        "website": "https://www.ulssantoantonio.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_tamega_sousa",
+        "name": "ULS do Tâmega e Sousa",
+        "official_name": "Unidade Local de Saúde do Tâmega e Sousa, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508550000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar do Tâmega e Sousa",
+          "ACES Tâmega I - Baixo Tâmega",
+          "ACES Tâmega II - Vale do Sousa Sul",
+          "ACES Tâmega III - Vale do Sousa Norte"
+        ],
+        "municipalities": [
+          "Penafiel",
+          "Amarante",
+          "Marco de Canaveses",
+          "Baião",
+          "Castelo de Paiva",
+          "Celorico de Basto",
+          "Felgueiras",
+          "Lousada",
+          "Paços de Ferreira",
+          "Paredes"
+        ],
+        "website": "https://www.ulsts.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_coimbra",
+        "name": "ULS de Coimbra",
+        "official_name": "Unidade Local de Saúde de Coimbra, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508560000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar e Universitário de Coimbra",
+          "Hospital Arcebispo João Crisóstomo - Cantanhede",
+          "Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais",
+          "ACES Pinhal Interior Norte"
+        ],
+        "municipalities": [
+          "Coimbra",
+          "Cantanhede",
+          "Condeixa-a-Nova",
+          "Mealhada",
+          "Mira",
+          "Mortágua",
+          "Penacova"
+        ],
+        "website": "https://www.ulscoimbra.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_aveiro",
+        "name": "ULS da Região de Aveiro",
+        "official_name": "Unidade Local de Saúde da Região de Aveiro, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508570000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar do Baixo Vouga",
+          "Hospital Dr. Francisco Zagalo - Ovar",
+          "ACES Baixo Vouga"
+        ],
+        "municipalities": [
+          "Aveiro",
+          "Ílhavo",
+          "Vagos",
+          "Águeda",
+          "Albergaria-a-Velha",
+          "Anadia",
+          "Estarreja",
+          "Murtosa",
+          "Oliveira do Bairro",
+          "Ovar",
+          "Sever do Vouga"
+        ],
+        "website": "https://www.ulsaveiro.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_leiria",
+        "name": "ULS da Região de Leiria",
+        "official_name": "Unidade Local de Saúde da Região de Leiria, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508580000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar de Leiria",
+          "ACES Pinhal Litoral"
+        ],
+        "municipalities": [
+          "Leiria",
+          "Marinha Grande",
+          "Batalha",
+          "Porto de Mós",
+          "Pombal"
+        ],
+        "website": "https://www.ulsleiria.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_viseu",
+        "name": "ULS de Viseu Dão-Lafões",
+        "official_name": "Unidade Local de Saúde de Viseu Dão-Lafões, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508590000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Tondela-Viseu",
+          "ACES Dão-Lafões"
+        ],
+        "municipalities": [
+          "Viseu",
+          "Tondela",
+          "Mangualde",
+          "Nelas",
+          "Oliveira de Frades",
+          "Penalva do Castelo",
+          "Santa Comba Dão",
+          "São Pedro do Sul",
+          "Sátão",
+          "Vila Nova de Paiva",
+          "Vouzela",
+          "Carregal do Sal",
+          "Mortágua"
+        ],
+        "website": "https://www.ulsviseu.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_cova_beira",
+        "name": "ULS da Cova da Beira",
+        "official_name": "Unidade Local de Saúde da Cova da Beira, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508600000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Cova da Beira",
+          "ACES Cova da Beira"
+        ],
+        "municipalities": [
+          "Covilhã",
+          "Fundão",
+          "Belmonte"
+        ],
+        "website": "https://www.ulscb.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_oeste",
+        "name": "ULS do Oeste",
+        "official_name": "Unidade Local de Saúde do Oeste, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508610000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar do Oeste",
+          "ACES Oeste Norte",
+          "ACES Oeste Sul"
+        ],
+        "municipalities": [
+          "Torres Vedras",
+          "Caldas da Rainha",
+          "Peniche",
+          "Óbidos",
+          "Bombarral",
+          "Cadaval",
+          "Lourinhã",
+          "Alcobaça",
+          "Nazaré"
+        ],
+        "website": "https://www.ulsoeste.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_medio_tejo",
+        "name": "ULS do Médio Tejo",
+        "official_name": "Unidade Local de Saúde do Médio Tejo, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508620000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar do Médio Tejo",
+          "ACES Médio Tejo"
+        ],
+        "municipalities": [
+          "Tomar",
+          "Abrantes",
+          "Torres Novas",
+          "Ourém",
+          "Ferreira do Zêzere",
+          "Mação",
+          "Sardoal",
+          "Vila Nova da Barquinha",
+          "Entroncamento",
+          "Constância",
+          "Vila de Rei",
+          "Sertã"
+        ],
+        "website": "https://www.ulsmediotejo.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_amadora_sintra",
+        "name": "ULS de Amadora/Sintra",
+        "official_name": "Unidade Local de Saúde de Amadora/Sintra, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508630000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital Professor Doutor Fernando Fonseca",
+          "ACES Amadora",
+          "ACES Sintra"
+        ],
+        "municipalities": [
+          "Amadora",
+          "Sintra"
+        ],
+        "website": "https://www.ulsas.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_almada_seixal",
+        "name": "ULS de Almada-Seixal",
+        "official_name": "Unidade Local de Saúde de Almada-Seixal, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508640000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital Garcia de Orta",
+          "ACES Almada-Seixal"
+        ],
+        "municipalities": [
+          "Almada",
+          "Seixal"
+        ],
+        "website": "https://www.ulssalmada.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_arco_ribeirinho",
+        "name": "ULS do Arco Ribeirinho",
+        "official_name": "Unidade Local de Saúde do Arco Ribeirinho, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508650000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar do Barreiro-Montijo",
+          "ACES Arco Ribeirinho"
+        ],
+        "municipalities": [
+          "Barreiro",
+          "Montijo",
+          "Moita",
+          "Alcochete"
+        ],
+        "website": "https://www.ulsarco.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_setubal",
+        "name": "ULS de Setúbal",
+        "official_name": "Unidade Local de Saúde de Setúbal, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508660000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar de Setúbal",
+          "ACES Arrábida"
+        ],
+        "municipalities": [
+          "Setúbal",
+          "Palmela",
+          "Sesimbra"
+        ],
+        "website": "https://www.ulssetubal.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_leziria",
+        "name": "ULS da Lezíria",
+        "official_name": "Unidade Local de Saúde da Lezíria, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508670000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital Distrital de Santarém",
+          "ACES Lezíria"
+        ],
+        "municipalities": [
+          "Santarém",
+          "Almeirim",
+          "Alpiarça",
+          "Benavente",
+          "Cartaxo",
+          "Chamusca",
+          "Coruche",
+          "Golegã",
+          "Rio Maior",
+          "Salvaterra de Magos"
+        ],
+        "website": "https://www.ulsleziria.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_estuario_tejo",
+        "name": "ULS do Estuário do Tejo",
+        "official_name": "Unidade Local de Saúde do Estuário do Tejo, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508680000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital de Vila Franca de Xira",
+          "ACES Estuário do Tejo"
+        ],
+        "municipalities": [
+          "Vila Franca de Xira",
+          "Arruda dos Vinhos",
+          "Azambuja",
+          "Alenquer"
+        ],
+        "website": "https://www.ulsest.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_lisboa_ocidental",
+        "name": "ULS de Lisboa Ocidental",
+        "official_name": "Unidade Local de Saúde de Lisboa Ocidental, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508690000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar de Lisboa Ocidental",
+          "ACES Lisboa Ocidental e Oeiras"
+        ],
+        "municipalities": [
+          "Lisboa (parte)",
+          "Oeiras"
+        ],
+        "website": "https://www.ulslo.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_lisboa_central",
+        "name": "ULS de Lisboa Central",
+        "official_name": "Unidade Local de Saúde de Lisboa Central, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508700000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Universitário de Lisboa Central",
+          "ACES Lisboa Central"
+        ],
+        "municipalities": [
+          "Lisboa (parte)"
+        ],
+        "website": "https://www.ulslc.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_lisboa_norte",
+        "name": "ULS de Lisboa Norte",
+        "official_name": "Unidade Local de Saúde de Lisboa Norte, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508710000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Universitário de Lisboa Norte",
+          "ACES Lisboa Norte"
+        ],
+        "municipalities": [
+          "Lisboa (parte)",
+          "Loures",
+          "Odivelas"
+        ],
+        "website": "https://www.ulsln.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_loures_odivelas",
+        "name": "ULS de Loures-Odivelas",
+        "official_name": "Unidade Local de Saúde de Loures-Odivelas, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "508720000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital Beatriz Ângelo",
+          "ACES Loures-Odivelas"
+        ],
+        "municipalities": [
+          "Loures",
+          "Odivelas",
+          "Mafra (parte)"
+        ],
+        "website": "https://www.ulslo.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_alentejo_central",
+        "name": "ULS do Alentejo Central",
+        "official_name": "Unidade Local de Saúde do Alentejo Central, E.P.E.",
+        "region": "Alentejo",
+        "ars": "ARS Alentejo",
+        "nif": "508730000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital do Espírito Santo de Évora",
+          "ACES Alentejo Central"
+        ],
+        "municipalities": [
+          "Évora",
+          "Arraiolos",
+          "Borba",
+          "Estremoz",
+          "Montemor-o-Novo",
+          "Mora",
+          "Mourão",
+          "Portel",
+          "Redondo",
+          "Reguengos de Monsaraz",
+          "Vendas Novas",
+          "Viana do Alentejo",
+          "Vila Viçosa",
+          "Alandroal"
+        ],
+        "website": "https://www.ulsac.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_algarve",
+        "name": "ULS do Algarve",
+        "official_name": "Unidade Local de Saúde do Algarve, E.P.E.",
+        "region": "Algarve",
+        "ars": "ARS Algarve",
+        "nif": "508740000",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Centro Hospitalar Universitário do Algarve",
+          "ACES Algarve I - Central",
+          "ACES Algarve II - Barlavento",
+          "ACES Algarve III - Sotavento"
+        ],
+        "municipalities": [
+          "Faro",
+          "Albufeira",
+          "Lagos",
+          "Loulé",
+          "Olhão",
+          "Portimão",
+          "Silves",
+          "Tavira",
+          "Aljezur",
+          "Castro Marim",
+          "Lagoa",
+          "Monchique",
+          "São Brás de Alportel",
+          "Vila do Bispo",
+          "Vila Real de Santo António",
+          "Alcoutim"
+        ],
+        "website": "https://www.ulsalgarve.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_barcelos_esposende",
+        "name": "ULS de Barcelos/Esposende",
+        "official_name": "Unidade Local de Saúde de Barcelos/Esposende, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508550001",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital de Santa Maria Maior - Barcelos",
+          "ACES Cávado III - Barcelos/Esposende"
+        ],
+        "municipalities": [
+          "Barcelos",
+          "Esposende"
+        ],
+        "website": "https://www.ulsbe.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_guimaraes",
+        "name": "ULS de Guimarães",
+        "official_name": "Unidade Local de Saúde de Guimarães, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "508550002",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital da Senhora da Oliveira - Guimarães",
+          "ACES Alto Ave"
+        ],
+        "municipalities": [
+          "Guimarães",
+          "Vizela",
+          "Fafe",
+          "Cabeceiras de Basto"
+        ],
+        "website": "https://www.ulsguimaraes.min-saude.pt",
+        "type": "ULS_2024"
+      },
+      {
+        "id": "uls_pinhal_interior",
+        "name": "ULS do Pinhal Interior",
+        "official_name": "Unidade Local de Saúde do Pinhal Interior, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "508550003",
+        "creation_year": 2024,
+        "legacy_entities": [
+          "Hospital de Lousa",
+          "ACES Pinhal Interior Sul"
+        ],
+        "municipalities": [
+          "Lousã",
+          "Miranda do Corvo",
+          "Góis",
+          "Pampilhosa da Serra",
+          "Arganil",
+          "Vila Nova de Poiares",
+          "Penela",
+          "Oleiros",
+          "Proença-a-Nova",
+          "Pedrógão Grande",
+          "Castanheira de Pêra",
+          "Figueiró dos Vinhos",
+          "Ansião",
+          "Alvaiázere"
+        ],
+        "website": "https://www.ulspi.min-saude.pt",
+        "type": "ULS_2024"
+      }
+    ],
+    "IPO": [
+      {
+        "id": "ipo_porto",
+        "name": "IPO do Porto",
+        "official_name": "Instituto Português de Oncologia do Porto Francisco Gentil, E.P.E.",
+        "region": "Norte",
+        "ars": "ARS Norte",
+        "nif": "503279578",
+        "creation_year": 1974,
+        "specialization": "Oncologia",
+        "website": "https://www.ipoporto.pt",
+        "type": "IPO"
+      },
+      {
+        "id": "ipo_coimbra",
+        "name": "IPO de Coimbra",
+        "official_name": "Instituto Português de Oncologia de Coimbra Francisco Gentil, E.P.E.",
+        "region": "Centro",
+        "ars": "ARS Centro",
+        "nif": "502189090",
+        "creation_year": 1953,
+        "specialization": "Oncologia",
+        "website": "https://www.ipocoimbra.pt",
+        "type": "IPO"
+      },
+      {
+        "id": "ipo_lisboa",
+        "name": "IPO de Lisboa",
+        "official_name": "Instituto Português de Oncologia de Lisboa Francisco Gentil, E.P.E.",
+        "region": "Lisboa e Vale do Tejo",
+        "ars": "ARS LVT",
+        "nif": "500834996",
+        "creation_year": 1923,
+        "specialization": "Oncologia",
+        "website": "https://www.ipolisboa.pt",
+        "type": "IPO"
+      }
+    ]
+  },
+  "data_sources": {
+    "transparency_portal": {
+      "base_url": "https://transparencia.sns.gov.pt",
+      "api_url": "https://transparencia.sns.gov.pt/api/records/1.0/search/",
+      "api_v2_url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/",
+      "datasets": [
+        {
+          "id": "agregados-economico-financeiros",
+          "description": "Financial aggregates",
+          "frequency": "monthly"
+        },
+        {
+          "id": "despesa-com-medicamentos-nos-hospitais-do-sns",
+          "description": "Medication expenses",
+          "frequency": "monthly"
+        },
+        {
+          "id": "conta-do-servico-nacional-de-saude",
+          "description": "SNS consolidated accounts",
+          "frequency": "annual"
+        },
+        {
+          "id": "lotacao-hospitalar-para-doentes-agudos-1",
+          "description": "Bed capacity",
+          "frequency": "monthly"
+        },
+        {
+          "id": "portal-base",
+          "description": "Public contracts",
+          "frequency": "continuous"
+        },
+        {
+          "id": "tempos-de-espera",
+          "description": "Waiting times",
+          "frequency": "monthly"
+        },
+        {
+          "id": "pessoal-ao-servico",
+          "description": "Personnel data",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "sns_portal": {
+      "base_url": "https://www.sns.gov.pt",
+      "entities_url": "https://www.sns.gov.pt/institucional/entidades-de-saude/"
+    },
+    "acss": {
+      "base_url": "https://www.acss.min-saude.pt"
+    }
+  }
+}
