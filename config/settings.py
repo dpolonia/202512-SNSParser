@@ -14,11 +14,11 @@ from pathlib import Path
 @dataclass
 class ParserConfig:
     """Main configuration class for the SNS parser."""
-    
-    # Base directories
-    base_dir: Path = field(default_factory=lambda: Path.home() / "sns_parser")
-    data_dir: Path = field(default_factory=lambda: Path.home() / "sns_parser" / "data")
-    output_dir: Path = field(default_factory=lambda: Path.home() / "sns_parser" / "data" / "exports")
+
+    # Base directories - using project root as base
+    base_dir: Path = field(default_factory=lambda: Path(__file__).parent.parent)
+    data_dir: Path = field(default_factory=lambda: Path(__file__).parent.parent / "data")
+    output_dir: Path = field(default_factory=lambda: Path(__file__).parent.parent / "data" / "exports")
     
     # API settings
     transparency_api_base: str = "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets"
